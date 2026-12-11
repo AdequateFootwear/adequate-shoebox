@@ -1,6 +1,6 @@
 {
  "sheet": "AdequateFootwear Trackable Collection and Missions",
- "read": "2026-11-23",
+ "read": "2026-12-11",
  "groups": [
   {
    "name": "Top personal items",
@@ -1273,6 +1273,54 @@
      "where": "At home"
     },
     {
+     "name": "AdequateOfrenda",
+     "tb": "TBB8DJM",
+     "tracking": "GS1QPQ",
+     "released": "2026-12-03",
+     "mission": "For Día de Muertos, families build ofrendas to welcome the dead home for a visit: candles to light the way, cempasúchil marigolds, whose color and scent are said to guide them, the foods they loved, and keepsakes from their lives. Give some litter a send-off, CITO-style! Go caching with a trash bag (or join a CITO event) and pick up litter along the way. Then build a small ofrenda from your haul, with a candle to light its way (LED is safest around trash), marigolds (real, paper, or drawn), and something from its travels: the label from the piece that came the farthest (check where it was made or bottled), or a note of where you found it all. The snack wrappers can stand in for its favorite foods. Attach a photo of your ofrenda, then send the trash on its way: bag it up and take it to a proper trash or recycling bin. Gloves on, and leave anything sharp or hazardous for the property owner or park staff!",
+     "goal": "To stay in Adequate's collection, lighting the way for litter on its journey to its final resting place!",
+     "about": "The Spirit Traveler Geocoin. On the front, a gold sugar skull in high relief, with a heart-shaped nose, scrollwork, and a butterfly in each eye, sits on a field of engraved marigolds, inside an antique bronze ring lettered \"Día de los Muertos\" in blackletter among flowers and leaves. On the back, a dripping white candle burns in front of a sunburst, its flame and smoke curling into ghostly shapes, among antique silver marigolds. Monarch butterflies travel up to 3,000 miles from Canada and the U.S. to winter in Mexico's mountain forests, arriving around Día de Muertos, and in some Indigenous traditions, such as the Mazahua's, they are the souls of ancestors returning.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Go caching with a trash bag, or join a CITO event, and pick up litter along the way"
+      },
+      {
+       "text": "Build a small ofrenda from your haul"
+      },
+      {
+       "text": "Add a candle to light its way"
+      },
+      {
+       "text": "Add marigolds (real, paper, or drawn)"
+      },
+      {
+       "text": "Add something from its travels, like the label from the piece that came the farthest, or a note of where you found it all"
+      },
+      {
+       "text": "Attach a photo of your ofrenda",
+       "photo": true
+      },
+      {
+       "text": "The snack wrappers can stand in for its favorite foods",
+       "reminder": true
+      },
+      {
+       "text": "An LED candle is safest around trash",
+       "reminder": true
+      },
+      {
+       "text": "Gloves on, and leave anything sharp or hazardous for the property owner or park staff",
+       "reminder": true
+      },
+      {
+       "text": "Send the trash on its way: bag it up and take it to a proper trash or recycling bin",
+       "reminder": true
+      }
+     ],
+     "where": "Either"
+    },
+    {
      "name": "AdequatePride",
      "tb": "TBAXPVG",
      "tracking": "PFACZF",
@@ -1572,6 +1620,46 @@
       },
       {
        "text": "Post it in your log"
+      }
+     ],
+     "where": "At home"
+    },
+    {
+     "name": "AdequateCalavera",
+     "tb": "TBBGVPW",
+     "tracking": "DD1TAQ",
+     "released": "2026-12-03",
+     "mission": "On Día de Muertos, even Death gets teased in verse. Calaveras literarias (\"literary skulls\") grew out of mock epitaphs; Mexican newspapers have printed them since the 19th century, and schoolchildren still learn to write them. In each one, Death (La Calaca, La Huesuda, La Pelona, La Catrina) comes to carry someone off, and the poet teases them all the way into the coffin. Find a cache, then write a calaverita about it: Death comes for the cache, or for you on the hunt. Make it at least four rhyming lines (the tradition uses eight-syllable lines rhyming ABAB or ABBA, but nobody's counting syllables), keep it affectionate and spoiler-free, and copy it into your log with the GC code. Bonus points for writing it in Spanish, with a translation, or for decorating a handwritten copy with marigolds and attaching a photo!",
+     "goal": "To rest in peace in Adequate's collection, and climb out of its coffin every Día de Muertos!",
+     "about": "The 2026 Day of the Dead Geocoin, shaped like a coffin. On the front, a skeleton in a lime-green sombrero, black suit and green bow tie, its face painted like a sugar skull, peeks out from behind a purple coffin lid decorated with a gold compass rose, blue scrollwork and an orange marigold. On the back, a sugar skull with a red star on its forehead sits between two lit candles, above a cempasúchil, the Mexican marigold whose bright petals and strong scent are said to guide the dead home for Día de Muertos, November 1 and 2.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Find a cache, then write a calaverita about it: Death comes for the cache, or for you on the hunt",
+       "words": 20
+      },
+      {
+       "text": "Make it at least four rhyming lines"
+      },
+      {
+       "text": "Copy it into your log with the cache's GC code",
+       "gc": 1
+      },
+      {
+       "text": "Eight-syllable lines rhyming ABAB or ABBA are traditional, but syllables aren't counted",
+       "reminder": true
+      },
+      {
+       "text": "Keep it affectionate and spoiler-free",
+       "reminder": true
+      },
+      {
+       "text": "Bonus: write it in Spanish, with a translation",
+       "bonus": true
+      },
+      {
+       "text": "Bonus: decorate a handwritten copy with marigolds, and attach a photo",
+       "bonus": true
       }
      ],
      "where": "At home"
@@ -2510,6 +2598,61 @@
      "where": "At home"
     },
     {
+     "name": "AdequateFhtagn",
+     "tb": "TBB7YZJ",
+     "tracking": "ARMYDA",
+     "released": "2026-12-03",
+     "mission": "This kraken has a distant ancestor: Cthulhu, who in H. P. Lovecraft's \"The Call of Cthulhu\" (Weird Tales, 1928) lies in sunken R'lyeh, at S 47° 09.000 W 126° 43.000. \"Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn\": \"In his house at R'lyeh dead Cthulhu waits dreaming.\" Find a cache whose name contains one of the chant's words, translated word by word: dead (ph'nglui), dream (mglw'nafh), house or home (wgah'nagl), or wait or sleep (fhtagn), or a form of one, like Dreamer or Waiting. A cache name with Cthulhu or R'lyeh in it counts too, of course! Then draw a treasure map from R'lyeh to your cache, with an X marking the spot. Coastlines and continents are optional, but get the bearing roughly right (a geocaching calculator or app will help), and label the distance. Attach a photo of your map and include the GC code. Bonus points for a line of your log in R'lyehian, with its translation (a R'lyehian dictionary will help)!",
+     "goal": "To stay in Adequate's collection, where it waits dreaming, like Cthulhu in R'lyeh!",
+     "about": "The 2025 Pirate Geocoin from Shop Geocaching, made for International Talk Like a Pirate Day on September 19. On one side, a little pirate in a tricorn hat and eye patch raises a cutlass from the rigging under a starry night sky, above a treasure map marked with a red X and \"25,\" while a red kraken's tentacles rise from below. On the other, the kraken itself, in a skull-and-crossbones hat, wraps its tentacles around a ship's wheel.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Find a cache whose name contains dead, dream, house, home, wait, sleep, Cthulhu or R'lyeh",
+       "mentions": [
+        "dead",
+        "dream",
+        "dreams",
+        "dreaming",
+        "dreamer",
+        "house",
+        "home",
+        "wait",
+        "waits",
+        "waiting",
+        "sleep",
+        "sleeping",
+        "asleep",
+        "Cthulhu",
+        "R'lyeh"
+       ]
+      },
+      {
+       "text": "Draw a treasure map from R'lyeh to your cache, with an X marking the spot"
+      },
+      {
+       "text": "Get the bearing roughly right, and label the distance"
+      },
+      {
+       "text": "Attach a photo of your map",
+       "photo": true
+      },
+      {
+       "text": "Include the GC code",
+       "gc": 1
+      },
+      {
+       "text": "Coastlines and continents are optional",
+       "reminder": true
+      },
+      {
+       "text": "Bonus: write a line of your log in R'lyehian, with its translation",
+       "bonus": true
+      }
+     ],
+     "where": "Either"
+    },
+    {
      "name": "AdequateHelm",
      "tb": "TBBFTW2",
      "tracking": "ARM5KM",
@@ -2807,6 +2950,40 @@
       }
      ],
      "where": "Either"
+    },
+    {
+     "name": "AdequateĶekatas",
+     "tb": "TBBF1DW",
+     "tracking": "WSFF0K",
+     "released": "2026-12-03",
+     "mission": "At Ziemassvētki, the Latvian winter solstice, masked mummers called ķekatas went from village to village bringing blessings and driving away evil spirits, dressed as bears, cranes, horses, goats, rabbits like the ones on this coin, and other creatures. Make a mask of your own (paper, cardboard, fabric, spoons for a crane's beak, paper ears for a rabbit...) and wear it to find a cache or to a caching event, then leave a good luck message for the next finders in the logbook. Rather not wear a mask? Craft a small creature of the same kind instead (a bear, a crane, a horse, a rabbit, or one of your own invention), attach a good luck message to it, and leave it in a cache for the next finder (if there's room). Either way, attach a photo and share your good luck message in your log!",
+     "goal": "To stay in Adequate's collection, masked and merry through the longest night!",
+     "about": "A stamp-shaped geocoin, the 26¢ 2026 Winter Solstice design, fourth of four 2026 equinox and solstice geocoins designed by Landsharkz for Shop Geocaching. One side shows two white hares in a snowy blue landscape among frosted shrubs, one crouching and one rearing up on its hind legs; the other, skiers on a snowy slope beneath red gondolas, with snow-covered evergreens and the year 2026. Both sides are framed in a folk-art border of white flowers and green leaves.\n\nIn the Latvian folk calendar, the winter solstice is Ziemassvētki. On its eve, people pulled a log around the farm with great shouting, mimicking the sun's progress, and then burned it, shedding the year's hardships with it. Masked mummers, the ķekatas, went from village to village to bring blessings and drive away evil spirits: bear masks were common, since a bear's growl was thought to frighten off evil, and a crane might be an inverted fur coat with spoons for its beak. Rabbits were among the animals they dressed as too, like the pair on this coin. The table held nine dishes, and a starry sky on the solstice promised a great harvest the next year.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Make a mask of your own: a bear, a crane, a horse, a rabbit, or another creature"
+      },
+      {
+       "text": "Wear it to find a cache or to a caching event"
+      },
+      {
+       "text": "Leave a good luck message for the next finders in the logbook"
+      },
+      {
+       "text": "Rather not wear a mask? Craft a small creature with a good luck message and leave it in a cache, if there's room",
+       "alternate": true
+      },
+      {
+       "text": "Attach a photo",
+       "photo": true
+      },
+      {
+       "text": "Share your good luck message in your log",
+       "words": 5
+      }
+     ],
+     "where": "In the field"
     }
    ]
   },
@@ -3452,6 +3629,387 @@
       {
        "text": "Attach a photo",
        "photo": true
+      }
+     ],
+     "where": "In the field"
+    }
+   ]
+  },
+  {
+   "name": "Around the Globe",
+   "trackables": [
+    {
+     "name": "AdequateBeans",
+     "tb": "TBBGZ9W",
+     "tracking": "SG6RXD",
+     "released": "2026-12-03",
+     "mission": "On May 2, 2000, the U.S. stopped deliberately scrambling the GPS signals civilians use, and handheld receivers went from accurate to about 300 feet to about 30. The next day, Dave Ulmer buried \"The Original Stash\" (GCF), a black bucket, most of the way into the ground near Beavercreek, Oregon, and posted its coordinates online: \"Take some stuff, leave some stuff! Record it all in the log book.\" It held software, videos, books, money, a slingshot, and a can of beans. A road crew's mower later destroyed the stash, but the can of beans survived and became a trackable of its own: the Original Can of Beans. Find something in a cache like something from the Original Stash: a book, a video or music, software, money (a coin counts), a slingshot, or anything bean-themed (no actual food!). Attach a photo of it with the GC code, and tell us which item it matches. If you take it, leave something in its place! Bonus points for beans!",
+     "goal": "To stay in Adequate's collection, safe from road-crew mowers!",
+     "about": "One of seven World Snowglobe tags, each commemorating the first geocache placed on a continent. In this one, a white bucket sits half-buried among ferns and tall evergreens: North America's, and geocaching's, very first, \"The Original Stash\" (GCF), hidden near Beavercreek, Oregon, on May 3, 2000, and found within a day of its coordinates being posted. (The real bucket was black.) Today the Original Stash Tribute Plaque (GCGV0P) marks the spot, and GCF's listing is locked but still viewable.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Find something in a cache like something from the Original Stash: a book, a video or music, software, money, a slingshot, or anything bean-themed",
+       "gc": 1
+      },
+      {
+       "text": "Attach a photo of it",
+       "photo": true
+      },
+      {
+       "text": "Say in your log which Original Stash item it matches",
+       "mentions": [
+        "book",
+        "video",
+        "music",
+        "software",
+        "money",
+        "coin",
+        "slingshot",
+        "bean",
+        "beans"
+       ]
+      },
+      {
+       "text": "No actual food",
+       "reminder": true
+      },
+      {
+       "text": "If you take it, leave something in its place",
+       "reminder": true
+      },
+      {
+       "text": "Bonus: beans!",
+       "bonus": true
+      }
+     ],
+     "where": "In the field"
+    },
+    {
+     "name": "AñadaAdecuada (AdequateVintage)",
+     "tb": "TBBGYBB",
+     "tracking": "SGTV7A",
+     "released": "2026-12-03",
+     "mission": "Less than two weeks after the Original Stash, a cache named, simply, \"Geocache\" (GC42) appeared in Chile, and its whole listing read: \"near Santiago, Chile. White bucket. Check this for wine and maps!\" Find wine or maps in a cache: a map (in the swag, on the container, on a trackable) or something wine-related (a cork, a grape, a wine-themed container), but never actual wine! Attach a photo with the GC code. Bonus points if the cache is a white bucket!",
+     "goal": "To stay in Adequate's collection and age like a fine wine!",
+     "about": "One of seven World Snowglobe tags, each commemorating the first geocache placed on a continent. In this one, a city skyline stands before snow-capped mountains, the way Santiago sits below the Andes: South America's first, \"Geocache\" (GC42), was hidden near Santiago, Chile, on May 15, 2000, and its listing is locked but still viewable. In Spanish, an añada is a wine's vintage, the harvest of a given year, and adecuada means \"adequate.\" Añada is also the polite command form of añadir, \"to add,\" so the name can be read as \"Add [geocaches] adequately.\"",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Find wine or maps in a cache: a map, or something wine-related like a cork, a grape, or a wine-themed container",
+       "gc": 1
+      },
+      {
+       "text": "Attach a photo",
+       "photo": true
+      },
+      {
+       "text": "Never actual wine!",
+       "reminder": true
+      },
+      {
+       "text": "Bonus: the cache is a white bucket",
+       "bonus": true
+      }
+     ],
+     "where": "In the field"
+    },
+    {
+     "name": "CeannGoLeor (AdequateHeadstart)",
+     "tb": "TBBGYWC",
+     "tracking": "SG0FDP",
+     "released": "2026-12-03",
+     "mission": "\"Europe's First\" (GC43) was hidden on Bray Head, on the Irish coast south of Dublin, on June 3, 2000. In 2003 it went missing, and in 2004 another cacher placed a replacement within eyeshot of the original spot, with a request: \"If you are visiting the replacement, do say hello to the original location!\" Find a cache that is a replacement, has been moved, or is a tribute to an original cache (its description or logs will tell you), and say hello to the original spot, if you can find it. Tell us its story, attach a photo from your visit (no spoilers), and include the GC code. Bonus points for a tribute to any first cache (a country's, a state's, a county's), like the \"Original Stash Tribute Plaque\" (GCGV0P)!",
+     "goal": "To stay in Adequate's collection, always within eyeshot of its original spot!",
+     "about": "One of seven World Snowglobe tags, each commemorating the first geocache placed on a continent. In this one, a green headland rises from the sea above a row of white houses: Bray Head, in County Wicklow, Ireland, where \"Europe's First\" (GC43) was hidden on June 3, 2000, about a month after the U.S. stopped scrambling civilian GPS. Its listing is still active. The walkway up past Lord Meath's Lodge once belonged to a railway company, which charged a penny to get through its gate every day except Friday. Bray Head is Ceann Bhré in Irish: ceann means \"head\" (and \"one,\" as in \"the first one\"), and go leor, \"enough,\" is Irish for adequate and the source of the English word \"galore.\"",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Find a cache that is a replacement, has been moved, or is a tribute to an original cache",
+       "gc": 1
+      },
+      {
+       "text": "Say hello to the original spot, if you can find it"
+      },
+      {
+       "text": "Tell us the cache's story",
+       "words": 20
+      },
+      {
+       "text": "Attach a photo from your visit",
+       "photo": true
+      },
+      {
+       "text": "Keep it spoiler-free",
+       "reminder": true
+      },
+      {
+       "text": "Bonus: a tribute to any first cache (a country's, a state's, a county's), like the \"Original Stash Tribute Plaque\" (GCGV0P)",
+       "bonus": true
+      }
+     ],
+     "where": "In the field"
+    },
+    {
+     "name": "KeteRawaka (AdequateKit)",
+     "tb": "TBBGY94",
+     "tracking": "SGFBGW",
+     "released": "2026-12-03",
+     "mission": "\"First New Zealand\" (GC45), hidden near Rotorua on May 12, 2000, was the first geocache in the Southern Hemisphere: a red bucket with a white lid, holding a couple of CDs, beer, some tools, and a Moro bar. Find a cache with a tool in it, or one that needs a tool to find, open, or sign (tweezers, a magnet, a grabber, a flashlight, a key). Attach a photo of the tool with the GC code, and keep it spoiler-free. Bonus points for a red bucket with a white lid!",
+     "goal": "To stay in Adequate's collection, tucked safely in its kete!",
+     "about": "One of seven World Snowglobe tags, each commemorating the first geocache placed on a continent. In this one, two palm-like trees and lush bush frame a blue lake below a green hill: Oceania's first, \"First New Zealand\" (GC45), hidden near Rotorua, on New Zealand's North Island, on May 12, 2000. It was hidden three days before South America's GC42 but listed after it, and its listing is locked but still viewable. In Māori, a kete is a woven flax basket for carrying treasures, and rawaka means \"enough,\" as much as is needed: an adequate kit.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Find a cache with a tool in it, or one that needs a tool to find, open, or sign (tweezers, a magnet, a grabber, a flashlight, a key)",
+       "gc": 1
+      },
+      {
+       "text": "Attach a photo of the tool",
+       "photo": true
+      },
+      {
+       "text": "Keep it spoiler-free",
+       "reminder": true
+      },
+      {
+       "text": "Bonus: a red bucket with a white lid",
+       "bonus": true
+      }
+     ],
+     "where": "In the field"
+    },
+    {
+     "name": "IkwetaSawa (AdequateEquator)",
+     "tb": "TBBGXXC",
+     "tracking": "SGH09X",
+     "released": "2026-12-03",
+     "mission": "\"Rift Valley\" (GC53), placed in Kenya on June 15, 2000, is a virtual cache right on the equator, where latitude 0° meets longitude 36° E. Find a cache within one minute of a whole-degree line of latitude or longitude (like N 42° 59.xxx or W 76° 00.xxx), then go stand on the line itself and take a screenshot or photo of your GPS reading (00.000, or as close as it will get). Include the GC code, and stand only where it's safe and legal to be: no private land, roadways, or water! Bonus points for a plaque or marker for the line, like a 45th parallel sign, and even more for a confluence, where two whole-degree lines cross, like GC53's!",
+     "goal": "To stay in Adequate's collection, right on the line!",
+     "about": "One of seven World Snowglobe tags, each commemorating the first geocache placed on a continent. This one, the set's only round globe, holds a flat-topped acacia on red earth between spiky plants that look like sisal, which fits: Africa's first, \"Rift Valley\" (GC53), is a virtual cache placed in Kenya on June 15, 2000, on a large sisal plantation near the Nakuru–Baringo road, and its owner calls it perhaps the first cache on the equator. Ikweta is Swahili for \"equator,\" borrowed from English, and sawa means both \"equal\" and \"okay.\" The equator's own name comes from the Medieval Latin aequator, \"equalizer,\" because day and night are equal when the sun crosses it.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Find a cache within one minute of a whole-degree line of latitude or longitude (like N 42° 59.xxx or W 76° 00.xxx)",
+       "gc": 1
+      },
+      {
+       "text": "Go stand on the line itself"
+      },
+      {
+       "text": "Attach a screenshot or photo of your GPS reading: 00.000, or as close as it will get",
+       "photo": true
+      },
+      {
+       "text": "Stand only where it's safe and legal to be: no private land, roadways, or water",
+       "reminder": true
+      },
+      {
+       "text": "Bonus: a plaque or marker for the line, like a 45th parallel sign",
+       "bonus": true
+      },
+      {
+       "text": "Bonus: a confluence, where two whole-degree lines cross",
+       "bonus": true
+      }
+     ],
+     "where": "In the field"
+    },
+    {
+     "name": "알맞은 비밀번호 (AdequatePIN)",
+     "tb": "TBBGYP4",
+     "tracking": "SGTFHE",
+     "released": "2026-12-03",
+     "mission": "On January 12, 2001, a cache named \"pin-box\" (GC157) was hidden at Seoul National University in South Korea, and its description began: \"It looks like a film box. There is a password.\" Find a cache with a physical lock that opens when you line up the right numbers, letters, or characters: a number lock, a word lock, a cryptex, or anything along those lines. Attach a photo of your signature on the logbook, or of the opened lock with the combination hidden, and include the GC code. Keep the combination and how you cracked it to yourself! Bonus points if you also find a film canister cache that day, for old times' sake.",
+     "goal": "To stay in Adequate's collection, under lock and key!",
+     "about": "One of seven World Snowglobe tags, each commemorating the first geocache placed on a continent. In this one, pines cling to a tall granite crag with a small pavilion perched on top, much like Yeonjudae, the cliff-top hermitage on Gwanaksan, the mountain beside Seoul National University. That's where Asia's first, \"pin-box\" (GC157), was hidden on January 12, 2001; its listing is locked but still viewable. In Korean, 비밀번호 (bimilbeonho), \"password,\" is literally \"secret number,\" which is just what a PIN is. 알맞은 (almajeun) means \"just right,\" the Korean for adequate, and it's related to 맞다 (matda), \"to be correct, to fit,\" which is what a password has to be.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Find a cache with a physical lock that opens when you line up the right numbers, letters, or characters: a number lock, a word lock, a cryptex, or anything along those lines",
+       "gc": 1
+      },
+      {
+       "text": "Attach a photo of your signature on the logbook, or of the opened lock with the combination hidden",
+       "photo": true
+      },
+      {
+       "text": "Keep the combination and how you cracked it to yourself",
+       "reminder": true
+      },
+      {
+       "text": "Bonus: find a film canister cache the same day",
+       "bonus": true
+      }
+     ],
+     "where": "In the field"
+    },
+    {
+     "name": "AdequateErebus",
+     "tb": "TBBGXJ6",
+     "tracking": "SGKA71",
+     "released": "2026-12-03",
+     "mission": "\"Ross Island\" (GCA252) was hidden in Antarctica on October 29, 2002: a small aluminum box of Antarctic trinkets on a windy volcanic ridge. Find a cache in the snow, and attach a photo of its log with the snow in the shot (no spoilers!), with the GC code. Can't get to snow? Find a penguin in a cache instead (in the swag, on a trackable, or the container itself): Ross Island is home to Cape Royds, the world's southernmost penguin colony. Bonus points for a penguin in the snow!",
+     "goal": "To stay in Adequate's collection, where the snow only falls when you shake it!",
+     "about": "One of seven World Snowglobe tags, each commemorating the first geocache placed on a continent. In this one, a snowy mountain rises behind a research station's colorful buildings: Ross Island is home to both McMurdo Station and New Zealand's green Scott Base. Antarctica's first, \"Ross Island\" (GCA252), was hidden there on October 29, 2002, and archived years later when its owner could no longer maintain it. The island was built by four volcanoes, among them Mount Erebus, thought to be the southernmost active volcano in the world, where a lava lake has churned in the crater since at least 1972.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Find a cache in the snow",
+       "gc": 1
+      },
+      {
+       "text": "Attach a photo of its log with the snow in the shot",
+       "photo": true
+      },
+      {
+       "text": "Keep it spoiler-free",
+       "reminder": true
+      },
+      {
+       "text": "Can't get to snow? Find a penguin in a cache instead (in the swag, on a trackable, or the container itself)",
+       "alternate": true
+      },
+      {
+       "text": "Bonus: a penguin in the snow",
+       "bonus": true
+      }
+     ],
+     "where": "In the field"
+    }
+   ]
+  },
+  {
+   "name": "String Theory",
+   "trackables": [
+    {
+     "name": "AdequateAmber",
+     "tb": "TBBGGBE",
+     "tracking": "HH4Z9J",
+     "released": "2026-12-03",
+     "mission": "These bulbs make a string of lights, and you get to be the electricity. Light-paint at a cache (an event counts!): set your camera to a long exposure (many phones have a night or long-exposure mode, and free apps can do it too), then draw in the air at GZ with orange light: the cache's name, a Travel Bug, a squiggle, anything you like. A phone screen, a glow stick, a bike light, or a flashlight behind colored plastic or a candy wrapper all work. Attach your photo with the GC code, and keep the hide out of the shot! Stay safe after dark. One painting in every color can discover the whole string at once.",
+     "goal": "To stay in Adequate's collection, where the whole string stays lit!",
+     "about": "A Travel Bug tag shaped like an orange holiday light, with a silver socket and the Travel Bug logo, a gift with larger orders from Shop Geocaching and other distributors. Orange and amber LEDs got truly bright around 1990, when a Hewlett-Packard team developed aluminum indium gallium phosphide (AlInGaP), which went into car lights, traffic signals, and big display signs. The word \"electric\" comes from amber, too: rubbed amber attracts light things, and in 1600 William Gilbert named that pull after amber's Greek name, ēlektron.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Light-paint at a cache or event: draw in the air at GZ with orange light, on a long exposure",
+       "gc": 1
+      },
+      {
+       "text": "Attach your photo",
+       "photo": true
+      },
+      {
+       "text": "Keep the hide out of the shot",
+       "reminder": true
+      },
+      {
+       "text": "Stay safe after dark",
+       "reminder": true
+      },
+      {
+       "text": "One painting in every color can discover the whole string at once",
+       "reminder": true
+      }
+     ],
+     "where": "In the field"
+    },
+    {
+     "name": "AdequateDoping",
+     "tb": "TBBGJ22",
+     "tracking": "HHN3J8",
+     "released": "2026-12-03",
+     "mission": "These bulbs make a string of lights, and you get to be the electricity. Light-paint at a cache (an event counts!): set your camera to a long exposure (many phones have a night or long-exposure mode, and free apps can do it too), then draw in the air at GZ with yellow light: the cache's name, a Travel Bug, a squiggle, anything you like. A phone screen, a glow stick, a bike light, or a flashlight behind colored plastic or a candy wrapper all work. Attach your photo with the GC code, and keep the hide out of the shot! Stay safe after dark. One painting in every color can discover the whole string at once.",
+     "goal": "To stay in Adequate's collection, where the whole string stays lit!",
+     "about": "A Travel Bug tag shaped like a yellow holiday light, with a silver socket and the Travel Bug logo, a gift with larger orders from Shop Geocaching and other distributors. The first LEDs glowed only red. In the early 1970s, M. George Craford's team at Monsanto doped gallium arsenide phosphide with nitrogen (doping means adding a pinch of another element to a semiconductor to change how it behaves) and got the first yellow LED, bright orange and green ones, and red LEDs about ten times brighter than before: performance-enhancing doping of the best kind.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Light-paint at a cache or event: draw in the air at GZ with yellow light, on a long exposure",
+       "gc": 1
+      },
+      {
+       "text": "Attach your photo",
+       "photo": true
+      },
+      {
+       "text": "Keep the hide out of the shot",
+       "reminder": true
+      },
+      {
+       "text": "Stay safe after dark",
+       "reminder": true
+      },
+      {
+       "text": "One painting in every color can discover the whole string at once",
+       "reminder": true
+      }
+     ],
+     "where": "In the field"
+    },
+    {
+     "name": "AdequateGreenGap",
+     "tb": "TBBGPJW",
+     "tracking": "HH238P",
+     "released": "2026-12-03",
+     "mission": "These bulbs make a string of lights, and you get to be the electricity. Light-paint at a cache (an event counts!): set your camera to a long exposure (many phones have a night or long-exposure mode, and free apps can do it too), then draw in the air at GZ with green light: the cache's name, a Travel Bug, a squiggle, anything you like. A phone screen, a glow stick, a bike light, or a flashlight behind colored plastic or a candy wrapper all work. Attach your photo with the GC code, and keep the hide out of the shot! Stay safe after dark. One painting in every color can discover the whole string at once.",
+     "goal": "To stay in Adequate's collection, where the whole string stays lit!",
+     "about": "A Travel Bug tag shaped like a green holiday light, with a silver socket and the Travel Bug logo, a gift with larger orders from Shop Geocaching and other distributors. Green is the hardest color to get out of an LED: efficiency falls off sharply as the light moves from blue into green and yellow, a slump engineers call the \"green gap.\" Its causes still aren't fully settled; one suspect is uneven patches of indium in the crystal, which keep the electrons and holes that make light from meeting as often. Luckily, human eyes are most sensitive to green, so even a dim green LED looks bright.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Light-paint at a cache or event: draw in the air at GZ with green light, on a long exposure",
+       "gc": 1
+      },
+      {
+       "text": "Attach your photo",
+       "photo": true
+      },
+      {
+       "text": "Keep the hide out of the shot",
+       "reminder": true
+      },
+      {
+       "text": "Stay safe after dark",
+       "reminder": true
+      },
+      {
+       "text": "One painting in every color can discover the whole string at once",
+       "reminder": true
+      }
+     ],
+     "where": "In the field"
+    },
+    {
+     "name": "AdequateFlux",
+     "tb": "TBBGNK4",
+     "tracking": "HHZR91",
+     "released": "2026-12-03",
+     "mission": "These bulbs make a string of lights, and you get to be the electricity. Light-paint at a cache (an event counts!): set your camera to a long exposure (many phones have a night or long-exposure mode, and free apps can do it too), then draw in the air at GZ with blue light: the cache's name, a Travel Bug, a squiggle, anything you like. A phone screen, a glow stick, a bike light, or a flashlight behind colored plastic or a candy wrapper all work. Attach your photo with the GC code, and keep the hide out of the shot! Stay safe after dark. One painting in every color can discover the whole string at once.",
+     "goal": "To stay in Adequate's collection, where the whole string stays lit!",
+     "about": "A Travel Bug tag shaped like a blue holiday light, with a silver socket and the Travel Bug logo, a gift with larger orders from Shop Geocaching and other distributors. Red and green LEDs had been around for decades, but without blue, there was no way to make white LED light. In the early 1990s, Isamu Akasaki and Hiroshi Amano at Nagoya University, and Shuji Nakamura at Nichia Chemicals, a small company in Tokushima, finally got bright blue light out of semiconductors, and in 2014 they shared the Nobel Prize in Physics \"for the invention of efficient blue light-emitting diodes which has enabled bright and energy-saving white light sources.\" Fiat lux! Luminous flux, measured in lumens, is how much light a lamp gives off, and white LEDs give off a lot of it per watt: in 2014, the best made just over 300 lumens per watt, against about 16 for an ordinary bulb and close to 70 for a fluorescent lamp, and they last up to 100,000 hours. With about a quarter of the world's electricity going to lighting, that adds up.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Light-paint at a cache or event: draw in the air at GZ with blue light, on a long exposure",
+       "gc": 1
+      },
+      {
+       "text": "Attach your photo",
+       "photo": true
+      },
+      {
+       "text": "Keep the hide out of the shot",
+       "reminder": true
+      },
+      {
+       "text": "Stay safe after dark",
+       "reminder": true
+      },
+      {
+       "text": "One painting in every color can discover the whole string at once",
+       "reminder": true
       }
      ],
      "where": "In the field"

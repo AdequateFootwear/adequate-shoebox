@@ -733,6 +733,46 @@
    "source": "TBB7J43.jpg"
   }
  ],
+ "TBB7YZJ": [
+  {
+   "file": "tbb7yzj.jpg",
+   "w": 1400,
+   "h": 1285,
+   "card": "cards/tbb7yzj.jpg",
+   "cw": 640,
+   "ch": 588,
+   "source": "TBB7YZJ.jpg"
+  },
+  {
+   "file": "tbb7yzj-back.jpg",
+   "w": 1400,
+   "h": 1321,
+   "card": "cards/tbb7yzj-back.jpg",
+   "cw": 640,
+   "ch": 604,
+   "source": "TBB7YZJ-back.jpg"
+  }
+ ],
+ "TBB8DJM": [
+  {
+   "file": "tbb8djm.jpg",
+   "w": 1395,
+   "h": 1400,
+   "card": "cards/tbb8djm.jpg",
+   "cw": 638,
+   "ch": 640,
+   "source": "TBB8DJM.jpg"
+  },
+  {
+   "file": "tbb8djm-back.jpg",
+   "w": 1364,
+   "h": 1400,
+   "card": "cards/tbb8djm-back.jpg",
+   "cw": 623,
+   "ch": 640,
+   "source": "TBB8DJM-back.jpg"
+  }
+ ],
  "TBB8Q7V": [
   {
    "file": "tbb8q7v.jpg",
@@ -1258,6 +1298,26 @@
    "source": "TBBF166-back.jpg"
   }
  ],
+ "TBBF1DW": [
+  {
+   "file": "tbbf1dw.jpg",
+   "w": 1400,
+   "h": 1034,
+   "card": "cards/tbbf1dw.jpg",
+   "cw": 640,
+   "ch": 473,
+   "source": "TBBF1DW.jpg"
+  },
+  {
+   "file": "tbbf1dw-back.jpg",
+   "w": 1400,
+   "h": 1108,
+   "card": "cards/tbbf1dw-back.jpg",
+   "cw": 640,
+   "ch": 507,
+   "source": "TBBF1DW-back.jpg"
+  }
+ ],
  "TBBF1JY": [
   {
    "file": "tbbf1jy.jpg",
@@ -1371,6 +1431,86 @@
    "source": "TBBG7XC.jpg"
   }
  ],
+ "TBBGGBE": [
+  {
+   "file": "tbbggbe.jpg",
+   "w": 906,
+   "h": 1400,
+   "card": "cards/tbbggbe.jpg",
+   "cw": 414,
+   "ch": 640,
+   "source": "TBBGGBE.jpg"
+  },
+  {
+   "file": "tbbggbe-tbbgj22-tbbgpjw-tbbgnk4.jpg",
+   "w": 1400,
+   "h": 645,
+   "card": "cards/tbbggbe-tbbgj22-tbbgpjw-tbbgnk4.jpg",
+   "cw": 640,
+   "ch": 295,
+   "source": "TBBGGBE_TBBGJ22_TBBGPJW_TBBGNK4.jpg"
+  }
+ ],
+ "TBBGJ22": [
+  {
+   "file": "tbbgj22.jpg",
+   "w": 880,
+   "h": 1400,
+   "card": "cards/tbbgj22.jpg",
+   "cw": 402,
+   "ch": 640,
+   "source": "TBBGJ22.jpg"
+  },
+  {
+   "file": "tbbggbe-tbbgj22-tbbgpjw-tbbgnk4.jpg",
+   "w": 1400,
+   "h": 645,
+   "card": "cards/tbbggbe-tbbgj22-tbbgpjw-tbbgnk4.jpg",
+   "cw": 640,
+   "ch": 295,
+   "source": "TBBGGBE_TBBGJ22_TBBGPJW_TBBGNK4.jpg"
+  }
+ ],
+ "TBBGNK4": [
+  {
+   "file": "tbbgnk4.jpg",
+   "w": 861,
+   "h": 1400,
+   "card": "cards/tbbgnk4.jpg",
+   "cw": 394,
+   "ch": 640,
+   "source": "TBBGNK4.jpg"
+  },
+  {
+   "file": "tbbggbe-tbbgj22-tbbgpjw-tbbgnk4.jpg",
+   "w": 1400,
+   "h": 645,
+   "card": "cards/tbbggbe-tbbgj22-tbbgpjw-tbbgnk4.jpg",
+   "cw": 640,
+   "ch": 295,
+   "source": "TBBGGBE_TBBGJ22_TBBGPJW_TBBGNK4.jpg"
+  }
+ ],
+ "TBBGPJW": [
+  {
+   "file": "tbbgpjw.jpg",
+   "w": 870,
+   "h": 1400,
+   "card": "cards/tbbgpjw.jpg",
+   "cw": 398,
+   "ch": 640,
+   "source": "TBBGPJW.jpg"
+  },
+  {
+   "file": "tbbggbe-tbbgj22-tbbgpjw-tbbgnk4.jpg",
+   "w": 1400,
+   "h": 645,
+   "card": "cards/tbbggbe-tbbgj22-tbbgpjw-tbbgnk4.jpg",
+   "cw": 640,
+   "ch": 295,
+   "source": "TBBGGBE_TBBGJ22_TBBGPJW_TBBGNK4.jpg"
+  }
+ ],
  "TBBGVKB": [
   {
    "file": "tbbgvkb.jpg",
@@ -1389,6 +1529,26 @@
    "cw": 640,
    "ch": 480,
    "source": "TBBGVKB-back.jpg"
+  }
+ ],
+ "TBBGVPW": [
+  {
+   "file": "tbbgvpw.jpg",
+   "w": 1053,
+   "h": 1400,
+   "card": "cards/tbbgvpw.jpg",
+   "cw": 482,
+   "ch": 640,
+   "source": "TBBGVPW.jpg"
+  },
+  {
+   "file": "tbbgvpw-back.jpg",
+   "w": 1047,
+   "h": 1400,
+   "card": "cards/tbbgvpw-back.jpg",
+   "cw": 479,
+   "ch": 640,
+   "source": "TBBGVPW-back.jpg"
   }
  ],
  "TBBGWAR": [
@@ -1469,6 +1629,209 @@
    "cw": 561,
    "ch": 640,
    "source": "TBBGX1J_TBBGWPC_TBBGWGP_TBBGWAR.jpg"
+  }
+ ],
+ "TBBGXJ6": [
+  {
+   "file": "tbbgxj6.jpg",
+   "w": 947,
+   "h": 975,
+   "card": "cards/tbbgxj6.jpg",
+   "cw": 622,
+   "ch": 640,
+   "source": "TBBGXJ6.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "w": 1050,
+   "h": 1400,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "cw": 480,
+   "ch": 640,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6-globe.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "w": 1400,
+   "h": 839,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "cw": 640,
+   "ch": 384,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6.jpg"
+  }
+ ],
+ "TBBGXXC": [
+  {
+   "file": "tbbgxxc.jpg",
+   "w": 833,
+   "h": 985,
+   "card": "cards/tbbgxxc.jpg",
+   "cw": 541,
+   "ch": 640,
+   "source": "TBBGXXC.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "w": 1050,
+   "h": 1400,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "cw": 480,
+   "ch": 640,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6-globe.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "w": 1400,
+   "h": 839,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "cw": 640,
+   "ch": 384,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6.jpg"
+  }
+ ],
+ "TBBGY94": [
+  {
+   "file": "tbbgy94.jpg",
+   "w": 1033,
+   "h": 1033,
+   "card": "cards/tbbgy94.jpg",
+   "cw": 640,
+   "ch": 640,
+   "source": "TBBGY94.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "w": 1050,
+   "h": 1400,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "cw": 480,
+   "ch": 640,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6-globe.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "w": 1400,
+   "h": 839,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "cw": 640,
+   "ch": 384,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6.jpg"
+  }
+ ],
+ "TBBGYBB": [
+  {
+   "file": "tbbgybb.jpg",
+   "w": 991,
+   "h": 1037,
+   "card": "cards/tbbgybb.jpg",
+   "cw": 612,
+   "ch": 640,
+   "source": "TBBGYBB.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "w": 1050,
+   "h": 1400,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "cw": 480,
+   "ch": 640,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6-globe.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "w": 1400,
+   "h": 839,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "cw": 640,
+   "ch": 384,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6.jpg"
+  }
+ ],
+ "TBBGYP4": [
+  {
+   "file": "tbbgyp4.jpg",
+   "w": 719,
+   "h": 1152,
+   "card": "cards/tbbgyp4.jpg",
+   "cw": 399,
+   "ch": 640,
+   "source": "TBBGYP4.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "w": 1050,
+   "h": 1400,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "cw": 480,
+   "ch": 640,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6-globe.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "w": 1400,
+   "h": 839,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "cw": 640,
+   "ch": 384,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6.jpg"
+  }
+ ],
+ "TBBGYWC": [
+  {
+   "file": "tbbgywc.jpg",
+   "w": 967,
+   "h": 1009,
+   "card": "cards/tbbgywc.jpg",
+   "cw": 613,
+   "ch": 640,
+   "source": "TBBGYWC.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "w": 1050,
+   "h": 1400,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "cw": 480,
+   "ch": 640,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6-globe.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "w": 1400,
+   "h": 839,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "cw": 640,
+   "ch": 384,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6.jpg"
+  }
+ ],
+ "TBBGZ9W": [
+  {
+   "file": "tbbgz9w.jpg",
+   "w": 871,
+   "h": 1085,
+   "card": "cards/tbbgz9w.jpg",
+   "cw": 514,
+   "ch": 640,
+   "source": "TBBGZ9W.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "w": 1050,
+   "h": 1400,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6-globe.jpg",
+   "cw": 480,
+   "ch": 640,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6-globe.jpg"
+  },
+  {
+   "file": "tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "w": 1400,
+   "h": 839,
+   "card": "cards/tbbgz9w-tbbgybb-tbbgywc-tbbgy94-tbbgxxc-tbbgyp4-tbbgxj6.jpg",
+   "cw": 640,
+   "ch": 384,
+   "source": "TBBGZ9W_TBBGYBB_TBBGYWC_TBBGY94_TBBGXXC_TBBGYP4_TBBGXJ6.jpg"
   }
  ],
  "TBBGZG8": [
