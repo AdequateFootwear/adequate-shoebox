@@ -41,6 +41,26 @@
    "source": "TB6850C.jpg"
   }
  ],
+ "TB7M886": [
+  {
+   "file": "tb7m886.jpg",
+   "w": 1167,
+   "h": 1400,
+   "card": "cards/tb7m886.jpg",
+   "cw": 533,
+   "ch": 640,
+   "source": "TB7M886.jpg"
+  },
+  {
+   "file": "tb7m886-back.jpg",
+   "w": 1400,
+   "h": 1377,
+   "card": "cards/tb7m886-back.jpg",
+   "cw": 640,
+   "ch": 629,
+   "source": "TB7M886-back.jpg"
+  }
+ ],
  "TB8A5TK": [
   {
    "file": "tb8a5tk.jpg",
@@ -271,6 +291,26 @@
    "cw": 640,
    "ch": 426,
    "source": "TB9T1MW-back.jpg"
+  }
+ ],
+ "TBA0DQA": [
+  {
+   "file": "tba0dqa.jpg",
+   "w": 1400,
+   "h": 601,
+   "card": "cards/tba0dqa.jpg",
+   "cw": 640,
+   "ch": 275,
+   "source": "TBA0DQA.jpg"
+  },
+  {
+   "file": "tba0dqa-back.jpg",
+   "w": 1400,
+   "h": 625,
+   "card": "cards/tba0dqa-back.jpg",
+   "cw": 640,
+   "ch": 286,
+   "source": "TBA0DQA-back.jpg"
   }
  ],
  "TBA5TG4": [
@@ -908,6 +948,26 @@
    "source": "TBBABMW.jpg"
   }
  ],
+ "TBBACMT": [
+  {
+   "file": "tbbacmt.jpg",
+   "w": 1400,
+   "h": 1026,
+   "card": "cards/tbbacmt.jpg",
+   "cw": 640,
+   "ch": 469,
+   "source": "TBBACMT.jpg"
+  },
+  {
+   "file": "tbbacmt-back.jpg",
+   "w": 1400,
+   "h": 1058,
+   "card": "cards/tbbacmt-back.jpg",
+   "cw": 640,
+   "ch": 483,
+   "source": "TBBACMT-back.jpg"
+  }
+ ],
  "TBBAFZB": [
   {
    "file": "tbbafzb.jpg",
@@ -917,6 +977,26 @@
    "cw": 640,
    "ch": 640,
    "source": "TBBAFZB.jpg"
+  }
+ ],
+ "TBBAT8A": [
+  {
+   "file": "tbbat8a.jpg",
+   "w": 1400,
+   "h": 890,
+   "card": "cards/tbbat8a.jpg",
+   "cw": 640,
+   "ch": 407,
+   "source": "TBBAT8A.jpg"
+  },
+  {
+   "file": "tbbat8a-back.jpg",
+   "w": 1400,
+   "h": 904,
+   "card": "cards/tbbat8a-back.jpg",
+   "cw": 640,
+   "ch": 413,
+   "source": "TBBAT8A-back.jpg"
   }
  ],
  "TBBAWBZ": [
