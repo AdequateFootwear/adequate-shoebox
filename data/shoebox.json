@@ -1,6 +1,6 @@
 {
  "sheet": "AdequateFootwear Trackable Collection and Missions",
- "read": "2026-12-11",
+ "read": "2026-12-29",
  "groups": [
   {
    "name": "Top personal items",
@@ -1273,6 +1273,65 @@
      "where": "At home"
     },
     {
+     "name": "AdequateOddity",
+     "tb": "TB7M886",
+     "tracking": "P1P0CX",
+     "released": "2026-12-27",
+     "mission": "On HD 189733 b, a deep blue planet 63 light-years away, it may rain glass, sideways, in 4,500 mph winds. Good luck keeping the log in one piece! Pick a real planet or moon other than Earth and its Moon, and design a geocache for it. Choose two or three conditions there, and for each one, tell us:\n\n- what the condition is, and whether it's common or only happens once in a while\n- how your cache is built or hidden to handle it\n- what cachers have to do to reach the cache in spite of it\n\nDraw it, build it, or write it up as a cache page, and attach a picture of your work. Bonus points if your cache is made from something recycled, like this marble!\n\nNeed a world? Try one of these:\n- Venus: hot enough to melt lead, about 93 times Earth's air pressure at the surface, and sulfuric acid clouds\n- Mars: gritty dust that gets into moving parts, and about every 5 1/2 Earth years, a dust storm that can circle the planet\n- Io (Jupiter): hundreds of volcanoes, some with lava fountains miles high, and solid ground that can bulge up and down by as much as 330 feet\n- Titan (Saturn): methane lakes, ice as hard as rock, and an occasional cold, oily methane rain\n- Enceladus (Saturn): about -330°F, with jets of icy particles bursting out at about 800 mph\n- Kepler-16 b: two suns, and no solid ground to hide anything on",
+     "goal": "To stay in Adequate's collection, floating in a most peculiar way!",
+     "about": "A Geocaching Travel Bug Marble: a deep blue Earth of recycled glass, with kiln-fired continents on one side and a Travel Bug drawn as a space shuttle on the other. It has a distant look-alike in HD 189733 b, a planet 63 light-years away that is also a deep blue and may also owe its color to glass: not oceans, but tiny drops of it, condensed from silicates in the scorching clouds, that scatter blue light more than red. The name nods to David Bowie's \"Space Oddity,\" released on July 11, 1969, days before Apollo 11 left for the Moon. In 2013, astronaut Chris Hadfield recorded his own version aboard the International Space Station.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Design a geocache for a real planet or moon"
+      },
+      {
+       "text": "Choose a world other than Earth and its Moon",
+       "reminder": true
+      },
+      {
+       "text": "Choose two or three conditions there, and say in your log what each one is"
+      },
+      {
+       "text": "Say whether each is common or only happens once in a while",
+       "mentions": [
+        "common",
+        "often",
+        "always",
+        "constant",
+        "sometimes",
+        "occasional",
+        "occasionally",
+        "rare",
+        "rarely",
+        "once in a while"
+       ]
+      },
+      {
+       "text": "Say how your cache is built or hidden to handle each one",
+       "words": 20
+      },
+      {
+       "text": "Say what cachers have to do to reach it in spite of each one",
+       "words": 20
+      },
+      {
+       "text": "Draw it, build it, or write it up as a cache page, and attach a picture",
+       "photo": true
+      },
+      {
+       "text": "Bonus: make your cache from something recycled",
+       "bonus": true,
+       "mentions": [
+        "recycled",
+        "upcycled",
+        "reused"
+       ]
+      }
+     ],
+     "where": "At home"
+    },
+    {
      "name": "AdequateOfrenda",
      "tb": "TBB8DJM",
      "tracking": "GS1QPQ",
@@ -1503,6 +1562,61 @@
       },
       {
        "text": "No need to purchase the coin you design, unless you want to",
+       "reminder": true
+      }
+     ],
+     "where": "At home"
+    },
+    {
+     "name": "AdequateVessel",
+     "tb": "TBBAT8A",
+     "tracking": "RCM145",
+     "released": "2026-12-27",
+     "mission": "Any identity is a kind of boat: a collection of \"ways of being,\" tied together to keep us afloat and help other people know what to expect from us. Change to one that fits better, and it's still a boat, but you constantly have to announce the change. Try to go without certain boats, and society has a hard time placing you. Maybe nobody can go without ever taking any boats at all — without using any forms of identity. But it doesn't have to be a grand ship, built to last, sailed by someone else. It can be a loose raft, cobbled together from your current ways of being, retired when you're done with it, and rebuilt when you need a new one.\n\nThis flag is a safe harbor. Whatever you're sailing, it says there's a place here for those who don't travel on society's standard ships and aren't automatically welcomed in other harbors. It keeps getting broader because we keep realizing that more and more ships don't have to be sailed by society. We can jump ship and sail our own rafts, including the broad spectrum of rafts we're born with. In 2021, the harbor added yellow and purple for intersex people, who are born with sex traits that don't fit the usual two boxes.\n\nNow cobble together a raft of your own from popsicle sticks or something similar. Let it stand for your \"geocacher\" identity, or any other identity you want. Write five of your ways of being a geocacher (or whatever your raft is) on it. These should ideally be your own views on how to geocache, rather than the official rules, but both can work. Attach a photo, and tell us:\n\n- Which one would be the hardest to untie?\n- Which one have you swapped out before, or might you someday?\n- When have you gone against one of them, and did it help you stay afloat?\n\nShare only what you want to. AI permitted for research; the raft and the words must be yours. No hatred.",
+     "goal": "To stay in Adequate's collection, moored in a safe harbor!",
+     "about": "The Global Inclusive Pride Flag Geocoin from Rainbow Caching, a UK geocaching shop, in rainbow plating. A vessel can be a boat, a body that carries a self, or a container, which makes every geocache a vessel, too.\n\nThis flag has been rebuilt many times. Gilbert Baker's 1978 original had eight stripes, and two were soon dropped, partly because of manufacturing limits. Philadelphia added black and brown in 2017 for queer people of color. In 2018, Daniel Quasar's Progress flag (see AdequateProgress, TBB8Q7V) added the trans flag's white, pink, and light blue. In 2021, Valentino Vecchietti of Intersex Equality Rights UK added the yellow and purple of the intersex flag, which Morgan Carpenter designed in 2013.\n\n\"Intersex\" is an umbrella term for differences in sex traits or reproductive anatomy. They may be there at birth or show up later, and intersex people can be women, men, nonbinary, or describe themselves another way. The flag's yellow was chosen because it's neither blue nor pink. Its circle is unbroken and unornamented, for wholeness and completeness, and for the right to make decisions about one's own body, since many intersex people had surgery as young children that wasn't medically needed and that they were too young to agree to.\n\nAs for rafts, the Buddha compared his own teachings to one made of grass, twigs, branches, and leaves: it's for crossing over, not for holding onto.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Cobble together a raft from popsicle sticks or something similar",
+       "mentions": [
+        "raft"
+       ]
+      },
+      {
+       "text": "Let it stand for your \"geocacher\" identity, or any other identity you want"
+      },
+      {
+       "text": "Write five of your ways of being on it"
+      },
+      {
+       "text": "Attach a photo",
+       "photo": true
+      },
+      {
+       "text": "Say in your log which one would be the hardest to untie",
+       "mentions": [
+        "hardest",
+        "untie"
+       ]
+      },
+      {
+       "text": "Say which one you've swapped out before, or might someday"
+      },
+      {
+       "text": "Say when you've gone against one, and whether it helped you stay afloat",
+       "words": 30
+      },
+      {
+       "text": "Share only what you want to",
+       "reminder": true
+      },
+      {
+       "text": "Make the raft and the words your own (AI only for research)",
+       "reminder": true
+      },
+      {
+       "text": "Keep it free of hatred",
        "reminder": true
       }
      ],
@@ -1977,6 +2091,49 @@
       }
      ],
      "where": "At home"
+    },
+    {
+     "name": "AdequateTautology",
+     "tb": "TBA0DQA",
+     "tracking": "RCY6Z2",
+     "released": "2026-12-27",
+     "mission": "\"Love is love\" is a tautology: a statement that's true no matter what. It's also an answer to every rule about who's allowed to love whom. The pairs holding hands on this coin aren't making a case for themselves. They're together, and love is love.\n\nNow find a tautology of your own that talks back to a rule. Pick any rule you want, written or unwritten, from geocaching or from life, and answer it with a tautology. Someone says park-and-grabs don't count? \"A find is a find.\"\n\nPut your tautology on a protest sign: paper, cardboard, sticks on the ground, anything you like. Attach a photo, and tell us what rule it's answering and who it's standing up for.\n\nAdditionally, I want you to look at the rule itself, and the reasons why it became a rule. Do you think the reasons still hold up today, in light of your tautology?",
+     "goal": "To be in Adequate's collection if it is in Adequate's collection!",
+     "about": "The Love is Love v2 geocoin from Rainbow Caching, a UK geocaching shop, in gold with glitter enamel, one of 40 made in this finish. The shop says the design is based on a geocacher's tattoo. On the front, \"LOVE IS LOVE\" runs in raised gold across the six colors of the pride flag. On the back, among recessed hearts, five pairs hold hands, including a person and a dog, and a devil and an angel. Nobody on this coin is asking permission.\n\nThe ancient Greeks used \"tautology\" as a put-down, for a statement that's only true because it says the same thing twice. In 1921, the philosopher Ludwig Wittgenstein borrowed the word for logic, where it came to mean a statement that is true in every possible case. \"Love is love\" is happy to be both.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Pick a rule, written or unwritten, from geocaching or from life",
+       "mentions": [
+        "rule",
+        "rules"
+       ]
+      },
+      {
+       "text": "Answer it with a tautology of your own"
+      },
+      {
+       "text": "Put your tautology on a protest sign: paper, cardboard, sticks on the ground, anything you like"
+      },
+      {
+       "text": "Attach a photo",
+       "photo": true
+      },
+      {
+       "text": "Say in your log what rule it's answering and who it's standing up for",
+       "words": 15
+      },
+      {
+       "text": "Say in your log why it became a rule, and whether the reasons still hold up today",
+       "words": 30,
+       "mentions": [
+        "reason",
+        "reasons",
+        "because"
+       ]
+      }
+     ],
+     "where": "Either"
     }
    ]
   },
@@ -2865,6 +3022,50 @@
       }
      ],
      "where": "At home"
+    },
+    {
+     "name": "AdequateŠūpoles",
+     "tb": "TBBACMT",
+     "tracking": "SP0AKQ",
+     "released": "2026-12-27",
+     "mission": "At Lieldienas, the Latvian spring equinox festival, everyone takes a turn on the swings. Swing with enough enthusiasm, the tradition goes, and you'll have energy for the whole year, and the mosquitoes and snakes will stay away. What cacher couldn't use that? Find a swing while you're out caching, and give it a go if you want! Attach a photo of the swing (you don't have to be in it), include the GC code of a cache nearby, and tell us what you'd like the swing to keep away this caching season. Can't find a swing? Makeshift swings count, but be safe!",
+     "goal": "To stay in Adequate's collection, recharging on the wire until spring!",
+     "about": "A stamp-shaped geocoin, the 26¢ 2026 Spring Equinox design, first of four 2026 equinox and solstice geocoins designed by Landsharkz for Shop Geocaching. One side shows swallows perched and swooping along the wires under a spring sky; the other, a duck standing at the water's edge, with a postmark and the year 2026.\n\nIn the Latvian folk calendar, the spring equinox is Lieldienas, the \"Big Day,\" which before Christianity celebrated the victory of light over darkness. Šūpoles is Latvian for \"swing.\" Swings were hung between two oak trees and swung at sunrise, and folk belief held that plenty of swinging would give you energy all year, keep you from oversleeping, and keep mosquitoes and snakes away. One folklorist sees the swinging as an imitation of the sun's movement, meant to make the fields fertile. Eggs were boiled with birch leaves, flowers, or colored yarn, and people tapped eggs end to end to make wishes: whoever's egg stayed whole got their wish. The holiday's bird is the swan, a cousin of the duck on this coin.",
+     "photo": "",
+     "checklist": [
+      {
+       "text": "Find a swing while you're out caching (a makeshift swing counts)",
+       "mentions": [
+        "swing",
+        "swings",
+        "swinging",
+        "swung"
+       ]
+      },
+      {
+       "text": "Give it a go, if you want",
+       "bonus": true
+      },
+      {
+       "text": "Attach a photo of the swing; you don't have to be in it",
+       "photo": true
+      },
+      {
+       "text": "Include the GC code of a cache nearby",
+       "gc": 1
+      },
+      {
+       "text": "Say in your log what you'd like the swing to keep away this caching season",
+       "mentions": [
+        "away"
+       ]
+      },
+      {
+       "text": "Be safe",
+       "reminder": true
+      }
+     ],
+     "where": "In the field"
     },
     {
      "name": "AdequateFernBlossom",
