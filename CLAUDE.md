@@ -72,7 +72,9 @@ here. Aegis uses **it/its** pronouns.
   a discover costs, and Aegis deletes discover logs that fall short of it.
 - No tracking, no analytics, no sign-in, and nothing collected from visitors (the checklist and the
   discovered list stay in the visitor's own browser, nowhere else). The only thing the
-  pages load from elsewhere is Google Fonts; TB codes link to `https://coord.info/<TB code>`.
+  pages load from elsewhere is Google Fonts; TB codes link to `https://coord.info/<TB code>`, and
+  every page's green masthead links to Adequate's Toolbox (Tools of the Trade,
+  `https://adequatefootwear.github.io/adequate-footwear/`) at its top right, by Aegis's choice.
 - **Never read geocaching.com automatically.** Its Terms of Use forbid using "any robot, spider,
   scraper, or other means to access, display, or collect data from our services without our express
   written permission". Release dates, photos and anything else come from the sheet and Aegis's own

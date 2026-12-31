@@ -68,6 +68,9 @@ a{color:var(--accent)}
 }
 .suite .who{display:inline-flex;align-items:center;gap:9px}
 .suite .by{color:var(--band-ink-2)}
+.suite .id{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;min-width:0}
+.suite .toolbox{display:inline-flex;align-items:center;gap:8px;margin-left:auto;color:inherit;text-decoration:none;text-align:right}
+.suite .toolbox:hover span{text-decoration:underline;text-underline-offset:3px}
 .mark{width:22px;height:22px;flex:none}
 .brand h1{
   font-family:"Barlow Condensed","Barlow",sans-serif;font-weight:700;font-size:48px;line-height:.95;
@@ -77,6 +80,7 @@ a{color:var(--accent)}
 .brand p{margin:10px 0 0;color:var(--band-ink-2);max-width:62ch}
 .brand .stats{margin-top:14px;color:var(--band-hl);font-family:"Barlow Condensed","Barlow",sans-serif;font-weight:600;font-size:15px;letter-spacing:.1em;text-transform:uppercase}
 @media (max-width:480px){.brand h1{font-size:40px}}
+@media (max-width:480px){.suite{flex-wrap:nowrap;align-items:flex-start}.suite .id{flex-direction:column;align-items:flex-start}.suite .toolbox{max-width:7.5em;line-height:1.15}}
 
 /* ---------- buttons ---------- */
 .btn{
