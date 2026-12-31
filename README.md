@@ -20,3 +20,4 @@ The pages are built from Adequate's collection sheet and Adequate's own photos, 
 `tools/import_sheet.py` reads a snapshot of the sheet into `data/shoebox.json`, `tools/import_photos.py`
 copies the photos into `photos/`, and `tools/build.py` builds the main page and each trackable's page.
 See `CLAUDE.md` for the full steps and what stays off the pages.
+Once a pull request merges, GitHub Pages republishes `main` within a few minutes.
